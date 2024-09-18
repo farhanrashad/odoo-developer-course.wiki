@@ -1,3 +1,3 @@
 Welcome to the odoo-developer-course wiki!
 
-[Decorators](/Decorators-in-Odoo)
+[Decorators](/odoo-developer-course/wiki/Decorators-in-Odoo)
