@@ -1,5 +1,3 @@
-### **Lecture: Data Structures and Algorithms in Odoo**
-
 #### **1. Introduction to Data Structures and Algorithms**
 
 - **What are Data Structures and Algorithms?**
