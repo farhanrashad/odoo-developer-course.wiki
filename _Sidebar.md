@@ -1,4 +1,6 @@
 # Course Contents
+### Introduction to Odoo ERP and Development Environment
+
 ### Programming Essentials for Odoo
 * [Basic Programming Concept](/farhanrashad/odoo-developer-course/wiki/Basic-Programming-Concepts)
 * [Data Structures and Algorithms](/farhanrashad/odoo-developer-course/wiki/Data-Structures-and-Algorithms)
