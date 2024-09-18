@@ -1,3 +1,12 @@
+1. [Introduction to Odoo Development](#1-introduction-to-odoo-development)
+2. [Odoo Module Structure](#2-odoo-module-structure)
+3. [Defining Models](#3-defining-models)
+4. [Views and User Interface](#4-views-and-user-interface)
+5. [Actions and Menus](#5-actions-and-menus)
+6. [Access Control](#6-access-control)
+7. [Common Python Methods](#7-common-python-methods)
+8. [Conclusion](#8-conclusion)
+
 #### **1. Introduction to Odoo Development**
 
 - **What is Odoo?**
